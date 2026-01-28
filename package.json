@@ -1,0 +1,27 @@
+{
+  "name": "bryntum-gantt-repro",
+  "version": "1.0.0",
+  "description": "Minimal reproduction for Bryntum Gantt issue",
+  "private": true,
+  "source": "index.html",
+  "scripts": {
+    "start": "parcel",
+    "build": "parcel build"
+  },
+  "dependencies": {
+    "@bryntum/gantt": "7.0.1",
+    "@bryntum/gantt-react": "7.0.1",
+    "@emotion/react": "^11.8.1",
+    "@emotion/styled": "^11.10.4",
+    "date-fns": "^2.16.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.21",
+    "@types/react-dom": "^18.0.6",
+    "parcel": "2.12.0",
+    "process": "^0.11.10",
+    "typescript": "5.0.4"
+  }
+}
